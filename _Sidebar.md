@@ -11,3 +11,5 @@
 ---
 
 [GitHub repo](https://github.com/arjunagi-a-rehman/dum-tum) · [npm](https://www.npmjs.com/package/dum-tum)
+
+[Releases](https://github.com/arjunagi-a-rehman/dum-tum/releases) · [Contributing](https://github.com/arjunagi-a-rehman/dum-tum/blob/main/CONTRIBUTING.md) · [Security](https://github.com/arjunagi-a-rehman/dum-tum/blob/main/SECURITY.md)
